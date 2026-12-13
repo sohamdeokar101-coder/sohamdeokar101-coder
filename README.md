@@ -2,7 +2,6 @@
 <h3 align="center">AI-Native Software Engineer | LLMs, Agentic AI & Data Automation</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:sohamdeokar1342@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Location-Nürnberg%2C%20Germany-blue?style=for-the-badge"/>
 </p>
@@ -87,13 +86,32 @@
 
 ### 🧩 Featured Projects
 
-| Project | Description | Outcome |
-|---|---|---|
-| **[AI-Driven Agentic Research Pipeline](#)** | Multi-agent system using LangGraph + MCP to standardize AI-driven data processing and synthesis | 🎯 90% accuracy in complex technical synthesis |
-| **[Automated Data Pipeline (Docker & CI/CD)](#)** | End-to-end pipeline with Python, PySpark, Airflow, Docker, and GitHub Actions | ⚙️ Fully automated, containerized, and CI/CD-tested |
-| **[Enterprise RAG Pipeline](#)** | Retrieval-Augmented Generation system using ChromaDB + OpenAI for document research | ⏱️ 60% reduction in information retrieval time |
+**🤖 Agentic AI & LLM Systems**
 
-> 💡 Replace the `#` links above with your actual repo URLs once you add these projects to GitHub.
+| Project | What it does | Stack |
+|---|---|---|
+| [multiagent-market-researcher](https://github.com/sohamdeokar101-coder/multiagent-market-researcher) | Multi-agent LangGraph workflow that researches a topic on the web and writes an executive report | LangGraph · LangChain · Ollama |
+| [Autonomous-Database-Query-and-Visualization-Agent](https://github.com/sohamdeokar101-coder/Autonomous-Database-Query-and-Visualization-Agent) | Text-to-SQL agent with self-correcting retries that builds interactive dashboards | LangGraph · DuckDB · Plotly |
+| [hybrid-search-rag-system](https://github.com/sohamdeokar101-coder/hybrid-search-rag-system) | RAG over technical docs combining BM25 + dense retrieval with reciprocal-rank fusion | ChromaDB · Sentence-Transformers |
+| [rag-evaluation-guardrails](https://github.com/sohamdeokar101-coder/rag-evaluation-guardrails) | Context-aware RAG with an evaluation engine and hallucination guardrails | FastAPI · ChromaDB · RAGAS |
+| [multimodal-document-parser-api](https://github.com/sohamdeokar101-coder/multimodal-document-parser-api) | Vision-LLM API that turns invoice images into validated JSON | FastAPI · Groq · Pydantic |
+| [tradingview_mcp](https://github.com/sohamdeokar101-coder/tradingview_mcp) | MCP server exposing market data and technical indicators to AI assistants (educational) | FastMCP · pandas |
+| [ai-chat-interface-python](https://github.com/sohamdeokar101-coder/ai-chat-interface-python) | Streaming chat interface with a FastAPI backend and Streamlit UI | FastAPI · Streamlit |
+| [prompt-playground-ui](https://github.com/sohamdeokar101-coder/prompt-playground-ui) | Playground for comparing prompts and model settings, with export | Streamlit · FastAPI |
+| [mini-llm-scratch-engine](https://github.com/sohamdeokar101-coder/mini-llm-scratch-engine) | Decoder-only transformer, tokenizer and training loop written from scratch | PyTorch |
+
+**📊 ML, Data Science & Data Engineering**
+
+| Project | What it does | Stack |
+|---|---|---|
+| [realtime-churn-prediction-api](https://github.com/sohamdeokar101-coder/realtime-churn-prediction-api) | Trained churn model served as a real-time prediction API | scikit-learn · XGBoost · FastAPI |
+| [timeseries-demand-forecasting](https://github.com/sohamdeokar101-coder/timeseries-demand-forecasting) | Multi-product demand forecasting with lag features and prediction intervals | statsmodels · scikit-learn |
+| [ab-testing-statistical-analysis](https://github.com/sohamdeokar101-coder/ab-testing-statistical-analysis) | End-to-end A/B test analysis with significance testing and a decision report | SciPy · statsmodels |
+| [object-detection-inference-pipeline](https://github.com/sohamdeokar101-coder/object-detection-inference-pipeline) | Batch object-detection pipeline with annotated outputs and metrics | YOLOv8 · OpenCV |
+| [plant-disease-detection](https://github.com/sohamdeokar101-coder/plant-disease-detection) | Transfer-learning (MobileNetV3) plant-disease classifier with a Streamlit web app | PyTorch · Streamlit |
+| [streaming-postgres-parquet](https://github.com/sohamdeokar101-coder/streaming-postgres-parquet) | Micro-batch event streaming into PostgreSQL and partitioned Parquet | SQLAlchemy · PyArrow |
+| [automated-api-etl-pipeline](https://github.com/sohamdeokar101-coder/automated-api-etl-pipeline) | Validated API → PostgreSQL ETL pipeline | pandas · Pydantic · PostgreSQL |
+| [ai-ml-dl-agentic-mastery](https://github.com/sohamdeokar101-coder/ai-ml-dl-agentic-mastery) | ML/DL algorithms implemented from scratch, step by step | NumPy · PyTorch |
 
 #### 📈 AI-Driven Equity Analysis & Agentic Research
 - Built an automated research pipeline using Agentic AI and LLMs for deep equity analysis and sentiment scoring
